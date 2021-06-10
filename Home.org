@@ -1,0 +1,8 @@
+
+* Write a novel
+** DONE First chapter
+** TODO Second chapter [1/2]
+*** DONE Design scenes
+*** TODO Design figures
+DEADLINE: <2018-11-20 Tue>
+** TODO Third chapter
